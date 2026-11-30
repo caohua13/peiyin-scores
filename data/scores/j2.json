@@ -522,8 +522,18 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T10:46:04.168Z"
+  },
+  "G27": {
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T10:46:04.696Z"
   }
  },
- "updatedAt": "2026-11-30T10:46:04.168Z",
- "cachedAt": "2026-11-30T10:46:02.344Z"
+ "updatedAt": "2026-11-30T10:46:04.696Z",
+ "cachedAt": "2026-11-30T10:46:04.168Z"
 }
