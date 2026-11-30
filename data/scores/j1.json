@@ -923,16 +923,17 @@
     "k5": "良好"
    },
    "adjust": {
-    "k6": -2
+    "k6": -2,
+    "k5": 1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T12:59:29.144Z"
+   "savedAt": "2026-11-30T12:59:38.382Z"
   }
  },
- "updatedAt": "2026-11-30T12:59:29.144Z",
- "cachedAt": "2026-11-30T12:59:25.763Z"
+ "updatedAt": "2026-11-30T12:59:38.382Z",
+ "cachedAt": "2026-11-30T12:59:29.144Z"
 }
