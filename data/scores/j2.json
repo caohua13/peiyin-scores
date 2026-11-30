@@ -711,15 +711,17 @@
     "k2": "良好",
     "k3": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": -2
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T11:39:08.809Z"
+   "savedAt": "2026-11-30T11:39:12.294Z"
   }
  },
- "updatedAt": "2026-11-30T11:39:08.809Z",
- "cachedAt": "2026-11-30T11:37:44.818Z"
+ "updatedAt": "2026-11-30T11:39:12.294Z",
+ "cachedAt": "2026-11-30T11:39:08.809Z"
 }
