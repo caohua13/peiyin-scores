@@ -272,8 +272,22 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T10:47:13.560Z"
+  },
+  "J9": {
+   "tiers": {
+    "k6": "优秀"
+   },
+   "adjust": {
+    "k6": -1
+   },
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T10:47:29.572Z"
   }
  },
- "updatedAt": "2026-11-30T10:47:13.560Z",
- "cachedAt": "2026-11-30T10:47:11.697Z"
+ "updatedAt": "2026-11-30T10:47:29.572Z",
+ "cachedAt": "2026-11-30T10:47:13.560Z"
 }
