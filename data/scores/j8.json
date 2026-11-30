@@ -652,8 +652,21 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T15:39:31.079Z"
+  },
+  "G14": {
+   "tiers": {
+    "k1": "优秀",
+    "k2": "优秀"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T15:40:24.473Z"
   }
  },
- "updatedAt": "2026-11-30T15:39:31.079Z",
- "cachedAt": "2026-11-30T15:39:04.409Z"
+ "updatedAt": "2026-11-30T15:40:24.473Z",
+ "cachedAt": "2026-11-30T15:39:31.079Z"
 }
