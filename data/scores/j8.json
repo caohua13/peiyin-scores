@@ -155,15 +155,17 @@
     "k2": "合格",
     "k1": "合格"
    },
-   "adjust": {},
+   "adjust": {
+    "k6": -2
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T08:53:20.225Z"
+   "savedAt": "2026-11-30T08:55:18.251Z"
   }
  },
- "updatedAt": "2026-11-30T08:53:20.225Z",
- "cachedAt": "2026-11-30T08:53:15.645Z"
+ "updatedAt": "2026-11-30T08:55:18.251Z",
+ "cachedAt": "2026-11-30T08:53:20.225Z"
 }
