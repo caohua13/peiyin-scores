@@ -716,8 +716,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T12:44:16.236Z"
+  },
+  "G29": {
+   "tiers": {
+    "k6": "合格"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T12:44:32.964Z"
   }
  },
- "updatedAt": "2026-11-30T12:44:16.236Z",
- "cachedAt": "2026-11-30T12:44:07.501Z"
+ "updatedAt": "2026-11-30T12:44:32.964Z",
+ "cachedAt": "2026-11-30T12:44:16.236Z"
 }
