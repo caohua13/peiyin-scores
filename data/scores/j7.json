@@ -778,8 +778,22 @@
    "note": "疑似AI",
    "abstain": false,
    "savedAt": "2026-11-30T11:46:04.377Z"
+  },
+  "G23": {
+   "tiers": {
+    "k1": "合格",
+    "k2": "合格",
+    "k3": "合格"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T11:46:48.760Z"
   }
  },
- "updatedAt": "2026-11-30T11:46:04.377Z",
- "cachedAt": "2026-11-30T11:45:54.107Z"
+ "updatedAt": "2026-11-30T11:46:48.760Z",
+ "cachedAt": "2026-11-30T11:46:04.377Z"
 }
