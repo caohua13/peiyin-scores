@@ -507,16 +507,16 @@
    },
    "adjust": {
     "k3": 1,
-    "k2": 0
+    "k2": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T15:07:00.267Z"
+   "savedAt": "2026-11-30T15:07:09.503Z"
   }
  },
- "updatedAt": "2026-11-30T15:07:00.267Z",
- "cachedAt": "2026-11-30T15:06:51.605Z"
+ "updatedAt": "2026-11-30T15:07:09.503Z",
+ "cachedAt": "2026-11-30T15:07:00.267Z"
 }
