@@ -634,17 +634,20 @@
   },
   "G5": {
    "tiers": {
-    "k1": "优秀"
+    "k1": "优秀",
+    "k2": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": -1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T12:19:55.149Z"
+   "savedAt": "2026-11-30T12:19:57.435Z"
   }
  },
- "updatedAt": "2026-11-30T12:19:55.149Z",
- "cachedAt": "2026-11-30T12:18:20.887Z"
+ "updatedAt": "2026-11-30T12:19:57.435Z",
+ "cachedAt": "2026-11-30T12:19:55.149Z"
 }
