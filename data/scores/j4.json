@@ -803,8 +803,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T12:56:00.457Z"
+  },
+  "G8": {
+   "tiers": {
+    "k2": "优秀"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T13:03:14.038Z"
   }
  },
- "updatedAt": "2026-11-30T12:56:00.457Z",
- "cachedAt": "2026-11-30T12:55:57.353Z"
+ "updatedAt": "2026-11-30T13:03:14.038Z",
+ "cachedAt": "2026-11-30T12:56:00.457Z"
 }
