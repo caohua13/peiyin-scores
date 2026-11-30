@@ -1022,17 +1022,20 @@
   },
   "G27": {
    "tiers": {
-    "k1": "良好"
+    "k1": "良好",
+    "k2": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k1": 2
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T14:06:26.743Z"
+   "savedAt": "2026-11-30T14:06:29.183Z"
   }
  },
- "updatedAt": "2026-11-30T14:06:26.743Z",
- "cachedAt": "2026-11-30T14:06:07.042Z"
+ "updatedAt": "2026-11-30T14:06:29.183Z",
+ "cachedAt": "2026-11-30T14:06:26.743Z"
 }
