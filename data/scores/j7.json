@@ -761,8 +761,18 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T11:44:49.485Z"
+  },
+  "G22": {
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "yi'si",
+   "abstain": false,
+   "savedAt": "2026-11-30T11:45:37.746Z"
   }
  },
- "updatedAt": "2026-11-30T11:44:49.485Z",
- "cachedAt": "2026-11-30T11:44:27.477Z"
+ "updatedAt": "2026-11-30T11:45:37.746Z",
+ "cachedAt": "2026-11-30T11:44:49.485Z"
 }
