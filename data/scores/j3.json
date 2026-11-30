@@ -483,8 +483,22 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T11:34:02.377Z"
+  },
+  "G12": {
+   "tiers": {
+    "k6": "合格"
+   },
+   "adjust": {
+    "k6": -1
+   },
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T11:34:53.544Z"
   }
  },
- "updatedAt": "2026-11-30T11:34:02.377Z",
- "cachedAt": "2026-11-30T11:29:14.186Z"
+ "updatedAt": "2026-11-30T11:34:53.544Z",
+ "cachedAt": "2026-11-30T11:34:02.377Z"
 }
