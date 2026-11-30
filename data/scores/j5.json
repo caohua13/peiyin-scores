@@ -557,15 +557,17 @@
     "k5": "良好",
     "k6": "合格"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": -2
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T13:27:38.815Z"
+   "savedAt": "2026-11-30T13:27:45.103Z"
   }
  },
- "updatedAt": "2026-11-30T13:27:38.815Z",
- "cachedAt": "2026-11-30T13:27:04.819Z"
+ "updatedAt": "2026-11-30T13:27:45.103Z",
+ "cachedAt": "2026-11-30T13:27:38.815Z"
 }
