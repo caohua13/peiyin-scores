@@ -862,16 +862,17 @@
     "k2": "良好"
    },
    "adjust": {
-    "k1": 1
+    "k1": 1,
+    "k2": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T13:45:14.870Z"
+   "savedAt": "2026-11-30T13:45:16.405Z"
   }
  },
- "updatedAt": "2026-11-30T13:45:14.870Z",
- "cachedAt": "2026-11-30T13:45:13.862Z"
+ "updatedAt": "2026-11-30T13:45:16.405Z",
+ "cachedAt": "2026-11-30T13:45:14.870Z"
 }
