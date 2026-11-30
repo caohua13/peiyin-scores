@@ -804,16 +804,16 @@
    "adjust": {
     "k2": 1,
     "k3": 1,
-    "k6": 1
+    "k6": 0
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T16:42:51.252Z"
+   "savedAt": "2026-11-30T16:42:53.551Z"
   }
  },
- "updatedAt": "2026-11-30T16:42:51.252Z",
- "cachedAt": "2026-11-30T16:42:19.977Z"
+ "updatedAt": "2026-11-30T16:42:53.551Z",
+ "cachedAt": "2026-11-30T16:42:51.252Z"
 }
