@@ -567,9 +567,9 @@
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
-   "note": "画质很糊，pei'yin'you'dian'dui'bu'shang",
+   "note": "画质很糊，pei'yin'you'dian'dui'bu'shang'ou'xing",
    "abstain": false,
-   "savedAt": "2026-11-30T12:14:05.763Z"
+   "savedAt": "2026-11-30T12:14:09.183Z"
   },
   "G23": {
    "tiers": {
@@ -612,6 +612,6 @@
    "savedAt": "2026-11-30T12:11:37.124Z"
   }
  },
- "updatedAt": "2026-11-30T12:14:05.763Z",
- "cachedAt": "2026-11-30T12:14:02.231Z"
+ "updatedAt": "2026-11-30T12:14:09.183Z",
+ "cachedAt": "2026-11-30T12:14:05.763Z"
 }
