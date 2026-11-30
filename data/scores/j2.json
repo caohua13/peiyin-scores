@@ -593,16 +593,17 @@
    "adjust": {
     "k2": -1,
     "k3": -1,
-    "k4": 0
+    "k4": 0,
+    "k6": 1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T10:59:33.502Z"
+   "savedAt": "2026-11-30T10:59:38.093Z"
   }
  },
- "updatedAt": "2026-11-30T10:59:33.502Z",
- "cachedAt": "2026-11-30T10:59:28.773Z"
+ "updatedAt": "2026-11-30T10:59:38.093Z",
+ "cachedAt": "2026-11-30T10:59:33.502Z"
 }
