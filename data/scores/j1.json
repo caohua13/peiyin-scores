@@ -787,16 +787,16 @@
     "k6": "合格"
    },
    "adjust": {
-    "k6": 1
+    "k6": 1.5
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T12:52:44.741Z"
+   "savedAt": "2026-11-30T12:52:46.174Z"
   }
  },
- "updatedAt": "2026-11-30T12:52:44.741Z",
- "cachedAt": "2026-11-30T12:52:43.484Z"
+ "updatedAt": "2026-11-30T12:52:46.174Z",
+ "cachedAt": "2026-11-30T12:52:44.741Z"
 }
