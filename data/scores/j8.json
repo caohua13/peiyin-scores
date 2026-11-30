@@ -515,8 +515,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T15:08:26.846Z"
+  },
+  "G7": {
+   "tiers": {
+    "k1": "优秀"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T15:09:06.484Z"
   }
  },
- "updatedAt": "2026-11-30T15:08:26.846Z",
- "cachedAt": "2026-11-30T15:07:34.957Z"
+ "updatedAt": "2026-11-30T15:09:06.484Z",
+ "cachedAt": "2026-11-30T15:08:26.846Z"
 }
