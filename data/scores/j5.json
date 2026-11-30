@@ -960,16 +960,17 @@
    "adjust": {
     "k1": 1,
     "k2": -1,
-    "k4": 1
+    "k4": 1,
+    "k5": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T13:53:54.735Z"
+   "savedAt": "2026-11-30T13:53:57.023Z"
   }
  },
- "updatedAt": "2026-11-30T13:53:54.735Z",
- "cachedAt": "2026-11-30T13:53:53.610Z"
+ "updatedAt": "2026-11-30T13:53:57.023Z",
+ "cachedAt": "2026-11-30T13:53:54.735Z"
 }
