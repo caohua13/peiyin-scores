@@ -588,8 +588,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T15:53:34.279Z"
+  },
+  "G11": {
+   "tiers": {
+    "k2": "优秀"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T15:53:51.975Z"
   }
  },
- "updatedAt": "2026-11-30T15:53:34.279Z",
- "cachedAt": "2026-11-30T15:53:27.762Z"
+ "updatedAt": "2026-11-30T15:53:51.975Z",
+ "cachedAt": "2026-11-30T15:53:34.279Z"
 }
