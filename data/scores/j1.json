@@ -501,16 +501,17 @@
     "k2": "优秀"
    },
    "adjust": {
-    "k3": 1
+    "k3": 1,
+    "k2": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T11:20:45.823Z"
+   "savedAt": "2026-11-30T11:20:46.982Z"
   }
  },
- "updatedAt": "2026-11-30T11:20:45.823Z",
- "cachedAt": "2026-11-30T11:20:42.554Z"
+ "updatedAt": "2026-11-30T11:20:46.982Z",
+ "cachedAt": "2026-11-30T11:20:45.823Z"
 }
