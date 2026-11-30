@@ -451,8 +451,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T10:29:19.207Z"
+  },
+  "G3": {
+   "tiers": {
+    "k6": "合格"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T10:29:33.898Z"
   }
  },
- "updatedAt": "2026-11-30T10:29:19.207Z",
- "cachedAt": "2026-11-30T10:28:59.022Z"
+ "updatedAt": "2026-11-30T10:29:33.898Z",
+ "cachedAt": "2026-11-30T10:29:19.207Z"
 }
