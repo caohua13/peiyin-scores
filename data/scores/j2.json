@@ -960,8 +960,20 @@
    "note": "疑似ai",
    "abstain": false,
    "savedAt": "2026-11-30T12:42:34.308Z"
+  },
+  "G24": {
+   "tiers": {
+    "k1": "良好"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T12:42:46.023Z"
   }
  },
- "updatedAt": "2026-11-30T12:42:39.820Z",
- "cachedAt": "2026-11-30T12:42:38.527Z"
+ "updatedAt": "2026-11-30T12:42:46.023Z",
+ "cachedAt": "2026-11-30T12:42:39.820Z"
 }
