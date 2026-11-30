@@ -444,16 +444,17 @@
     "k3": "优秀"
    },
    "adjust": {
-    "k2": -2
+    "k2": -2,
+    "k3": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T11:30:52.130Z"
+   "savedAt": "2026-11-30T11:30:53.193Z"
   }
  },
- "updatedAt": "2026-11-30T11:30:52.131Z",
- "cachedAt": "2026-11-30T11:30:49.081Z"
+ "updatedAt": "2026-11-30T11:30:53.193Z",
+ "cachedAt": "2026-11-30T11:30:52.131Z"
 }
