@@ -790,13 +790,13 @@
    },
    "adjust": {},
    "extraDeduct": 0,
-   "dq": false,
+   "dq": true,
    "review": 0,
    "note": "疑似AI",
    "abstain": false,
-   "savedAt": "2026-11-30T11:46:59.022Z"
+   "savedAt": "2026-11-30T11:47:02.723Z"
   }
  },
- "updatedAt": "2026-11-30T11:46:59.022Z",
- "cachedAt": "2026-11-30T11:46:58.913Z"
+ "updatedAt": "2026-11-30T11:47:02.723Z",
+ "cachedAt": "2026-11-30T11:46:59.022Z"
 }
