@@ -822,8 +822,21 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T13:03:38.568Z"
+  },
+  "G9": {
+   "tiers": {
+    "k1": "合格",
+    "k2": "合格"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T13:04:04.398Z"
   }
  },
- "updatedAt": "2026-11-30T13:03:38.568Z",
- "cachedAt": "2026-11-30T13:03:21.097Z"
+ "updatedAt": "2026-11-30T13:04:04.398Z",
+ "cachedAt": "2026-11-30T13:03:38.568Z"
 }
