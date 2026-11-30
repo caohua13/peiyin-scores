@@ -57,8 +57,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T16:34:03.326Z"
+  },
+  "G4": {
+   "tiers": {
+    "k1": "良好"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T16:34:42.600Z"
   }
  },
- "updatedAt": "2026-11-30T16:34:03.326Z",
- "cachedAt": "2026-11-30T16:34:03.226Z"
+ "updatedAt": "2026-11-30T16:34:42.600Z",
+ "cachedAt": "2026-11-30T16:34:03.326Z"
 }
