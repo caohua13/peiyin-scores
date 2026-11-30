@@ -852,15 +852,17 @@
     "k5": "优秀",
     "k6": "优秀"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": -1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T13:09:58.282Z"
+   "savedAt": "2026-11-30T13:10:07.953Z"
   }
  },
- "updatedAt": "2026-11-30T13:09:58.282Z",
- "cachedAt": "2026-11-30T13:09:55.028Z"
+ "updatedAt": "2026-11-30T13:10:07.953Z",
+ "cachedAt": "2026-11-30T13:09:58.282Z"
 }
