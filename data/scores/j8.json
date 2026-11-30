@@ -751,8 +751,18 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T16:31:49.484Z"
+  },
+  "G19": {
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "zhe",
+   "abstain": false,
+   "savedAt": "2026-11-30T16:32:33.810Z"
   }
  },
- "updatedAt": "2026-11-30T16:31:49.484Z",
- "cachedAt": "2026-11-30T16:31:20.493Z"
+ "updatedAt": "2026-11-30T16:32:33.810Z",
+ "cachedAt": "2026-11-30T16:31:49.484Z"
 }
