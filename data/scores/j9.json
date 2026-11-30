@@ -728,8 +728,21 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-11-30T16:00:44.920Z"
+  },
+  "G18": {
+   "tiers": {
+    "k1": "优秀",
+    "k2": "良好"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T16:01:08.107Z"
   }
  },
- "updatedAt": "2026-11-30T16:00:44.920Z",
- "cachedAt": "2026-11-30T16:00:44.743Z"
+ "updatedAt": "2026-11-30T16:01:08.107Z",
+ "cachedAt": "2026-11-30T16:00:44.920Z"
 }
