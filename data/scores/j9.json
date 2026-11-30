@@ -403,15 +403,17 @@
    "tiers": {
     "k2": "优秀"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": 1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-11-30T15:42:42.153Z"
+   "savedAt": "2026-11-30T15:42:48.864Z"
   }
  },
- "updatedAt": "2026-11-30T15:42:42.153Z",
- "cachedAt": "2026-11-30T15:42:04.471Z"
+ "updatedAt": "2026-11-30T15:42:48.864Z",
+ "cachedAt": "2026-11-30T15:42:42.153Z"
 }
