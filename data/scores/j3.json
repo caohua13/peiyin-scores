@@ -506,8 +506,21 @@
    "note": "视频画质太差，音画有点不同步。",
    "abstain": false,
    "savedAt": "2026-11-30T11:42:33.751Z"
+  },
+  "G14": {
+   "tiers": {
+    "k1": "优秀",
+    "k2": "良好"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-11-30T11:48:25.498Z"
   }
  },
- "updatedAt": "2026-11-30T11:42:33.751Z",
- "cachedAt": "2026-11-30T11:42:02.157Z"
+ "updatedAt": "2026-11-30T11:48:25.498Z",
+ "cachedAt": "2026-11-30T11:42:33.751Z"
 }
