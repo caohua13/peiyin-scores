@@ -616,16 +616,18 @@
    "savedAt": "2026-12-01T02:14:29.657Z"
   },
   "Xx02": {
-   "tiers": {},
+   "tiers": {
+    "k1": "优秀"
+   },
    "adjust": {},
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T02:14:31.490Z"
+   "savedAt": "2026-12-01T02:15:25.138Z"
   }
  },
- "updatedAt": "2026-12-01T02:15:07.482Z",
- "cachedAt": "2026-12-01T02:15:01.112Z"
+ "updatedAt": "2026-12-01T02:15:25.138Z",
+ "cachedAt": "2026-12-01T02:15:07.482Z"
 }
