@@ -393,8 +393,22 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-01T01:27:30.667Z"
+  },
+  "G22": {
+   "tiers": {
+    "k1": "优秀"
+   },
+   "adjust": {
+    "k1": 2
+   },
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-01T01:28:41.481Z"
   }
  },
- "updatedAt": "2026-12-01T01:27:30.667Z",
- "cachedAt": "2026-12-01T01:27:19.353Z"
+ "updatedAt": "2026-12-01T01:28:41.481Z",
+ "cachedAt": "2026-12-01T01:27:30.667Z"
 }
