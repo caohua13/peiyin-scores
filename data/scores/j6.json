@@ -901,16 +901,17 @@
     "k6": "合格"
    },
    "adjust": {
-    "k5": 1
+    "k5": 1,
+    "k6": -1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T02:20:03.879Z"
+   "savedAt": "2026-12-01T02:20:13.472Z"
   }
  },
- "updatedAt": "2026-12-01T02:20:03.879Z",
- "cachedAt": "2026-12-01T02:20:02.479Z"
+ "updatedAt": "2026-12-01T02:20:13.472Z",
+ "cachedAt": "2026-12-01T02:20:03.879Z"
 }
