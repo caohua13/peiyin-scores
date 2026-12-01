@@ -930,8 +930,23 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-01T02:20:49.035Z"
+  },
+  "J13": {
+   "tiers": {
+    "k1": "优秀",
+    "k2": "优秀"
+   },
+   "adjust": {
+    "k2": -2
+   },
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-01T02:20:54.470Z"
   }
  },
- "updatedAt": "2026-12-01T02:20:49.035Z",
- "cachedAt": "2026-12-01T02:20:47.669Z"
+ "updatedAt": "2026-12-01T02:20:54.470Z",
+ "cachedAt": "2026-12-01T02:20:49.035Z"
 }
