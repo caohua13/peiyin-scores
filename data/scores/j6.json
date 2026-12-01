@@ -571,15 +571,17 @@
     "k2": "良好",
     "k3": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k3": 1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T01:37:32.224Z"
+   "savedAt": "2026-12-01T01:37:35.324Z"
   }
  },
- "updatedAt": "2026-12-01T01:37:32.224Z",
- "cachedAt": "2026-12-01T01:37:24.672Z"
+ "updatedAt": "2026-12-01T01:37:35.324Z",
+ "cachedAt": "2026-12-01T01:37:32.224Z"
 }
