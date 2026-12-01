@@ -793,16 +793,17 @@
     "k3": "合格"
    },
    "adjust": {
-    "k2": 1
+    "k2": 1,
+    "k3": 2
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T02:18:07.860Z"
+   "savedAt": "2026-12-01T02:18:10.444Z"
   }
  },
- "updatedAt": "2026-12-01T02:18:07.860Z",
- "cachedAt": "2026-12-01T02:18:06.376Z"
+ "updatedAt": "2026-12-01T02:18:10.444Z",
+ "cachedAt": "2026-12-01T02:18:07.860Z"
 }
