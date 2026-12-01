@@ -442,16 +442,16 @@
    "adjust": {
     "k2": 1,
     "k3": 2,
-    "k4": 1
+    "k4": 0
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T01:31:10.699Z"
+   "savedAt": "2026-12-01T01:31:11.880Z"
   }
  },
- "updatedAt": "2026-12-01T01:31:10.699Z",
- "cachedAt": "2026-12-01T01:31:06.940Z"
+ "updatedAt": "2026-12-01T01:31:11.880Z",
+ "cachedAt": "2026-12-01T01:31:10.699Z"
 }
