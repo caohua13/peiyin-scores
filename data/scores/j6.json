@@ -676,8 +676,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-01T02:16:24.292Z"
+  },
+  "Xx05": {
+   "tiers": {
+    "k1": "良好"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-01T02:16:29.444Z"
   }
  },
- "updatedAt": "2026-12-01T02:16:24.292Z",
- "cachedAt": "2026-12-01T02:16:22.934Z"
+ "updatedAt": "2026-12-01T02:16:29.444Z",
+ "cachedAt": "2026-12-01T02:16:24.292Z"
 }
