@@ -233,8 +233,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-01T01:13:54.043Z"
+  },
+  "G13": {
+   "tiers": {
+    "k2": "合格"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-01T01:14:17.917Z"
   }
  },
- "updatedAt": "2026-12-01T01:13:54.043Z",
- "cachedAt": "2026-12-01T01:13:49.735Z"
+ "updatedAt": "2026-12-01T01:14:17.917Z",
+ "cachedAt": "2026-12-01T01:13:54.043Z"
 }
