@@ -785,8 +785,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-01T02:17:55.490Z"
+  },
+  "J6": {
+   "tiers": {
+    "k1": "优秀"
+   },
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-01T02:18:03.661Z"
   }
  },
- "updatedAt": "2026-12-01T02:17:55.490Z",
- "cachedAt": "2026-12-01T02:17:53.525Z"
+ "updatedAt": "2026-12-01T02:18:03.661Z",
+ "cachedAt": "2026-12-01T02:17:55.490Z"
 }
