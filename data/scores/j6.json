@@ -159,17 +159,20 @@
   },
   "G9": {
    "tiers": {
-    "k1": "优秀"
+    "k1": "优秀",
+    "k2": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": 1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T01:05:29.559Z"
+   "savedAt": "2026-12-01T01:05:33.641Z"
   }
  },
- "updatedAt": "2026-12-01T01:05:29.559Z",
- "cachedAt": "2026-12-01T01:05:08.204Z"
+ "updatedAt": "2026-12-01T01:05:33.641Z",
+ "cachedAt": "2026-12-01T01:05:29.559Z"
 }
