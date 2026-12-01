@@ -100,17 +100,19 @@
   },
   "G6": {
    "tiers": {
-    "k2": "合格"
+    "k2": "良好"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": -1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T00:58:37.370Z"
+   "savedAt": "2026-12-01T00:58:40.018Z"
   }
  },
- "updatedAt": "2026-12-01T00:58:37.370Z",
- "cachedAt": "2026-11-30T16:36:56.011Z"
+ "updatedAt": "2026-12-01T00:58:40.018Z",
+ "cachedAt": "2026-12-01T00:58:37.370Z"
 }
