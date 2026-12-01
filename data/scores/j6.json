@@ -644,16 +644,17 @@
     "k4": "良好"
    },
    "adjust": {
-    "k3": 1
+    "k3": 1,
+    "k4": 2
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T02:16:03.940Z"
+   "savedAt": "2026-12-01T02:16:06.257Z"
   }
  },
- "updatedAt": "2026-12-01T02:16:03.940Z",
- "cachedAt": "2026-12-01T02:16:02.258Z"
+ "updatedAt": "2026-12-01T02:16:06.258Z",
+ "cachedAt": "2026-12-01T02:16:03.940Z"
 }
