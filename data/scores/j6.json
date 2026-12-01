@@ -536,16 +536,17 @@
     "k4": "良好"
    },
    "adjust": {
-    "k3": 1
+    "k3": 1,
+    "k4": 1
    },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T01:36:19.361Z"
+   "savedAt": "2026-12-01T01:36:20.611Z"
   }
  },
- "updatedAt": "2026-12-01T01:36:19.362Z",
- "cachedAt": "2026-12-01T01:36:16.594Z"
+ "updatedAt": "2026-12-01T01:36:20.611Z",
+ "cachedAt": "2026-12-01T01:36:19.362Z"
 }
