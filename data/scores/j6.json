@@ -178,17 +178,20 @@
   },
   "G10": {
    "tiers": {
-    "k1": "良好"
+    "k1": "良好",
+    "k2": "合格"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": 1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T01:10:48.611Z"
+   "savedAt": "2026-12-01T01:10:52.844Z"
   }
  },
- "updatedAt": "2026-12-01T01:10:48.611Z",
- "cachedAt": "2026-12-01T01:08:26.118Z"
+ "updatedAt": "2026-12-01T01:10:52.844Z",
+ "cachedAt": "2026-12-01T01:10:48.611Z"
 }
