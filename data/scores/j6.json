@@ -871,17 +871,20 @@
   },
   "J10": {
    "tiers": {
-    "k1": "优秀"
+    "k1": "优秀",
+    "k2": "优秀"
    },
-   "adjust": {},
+   "adjust": {
+    "k2": 1
+   },
    "extraDeduct": 0,
    "dq": false,
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-01T02:19:42.276Z"
+   "savedAt": "2026-12-01T02:19:44.226Z"
   }
  },
- "updatedAt": "2026-12-01T02:19:42.276Z",
- "cachedAt": "2026-12-01T02:19:37.456Z"
+ "updatedAt": "2026-12-01T02:19:44.226Z",
+ "cachedAt": "2026-12-01T02:19:42.276Z"
 }
