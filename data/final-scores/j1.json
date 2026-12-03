@@ -12,8 +12,20 @@
    "freeMode": true,
    "free": {},
    "savedAt": "2026-12-03T02:11:24.076Z"
+  },
+  "test-T01": {
+   "mode": "standard",
+   "total": null,
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-03T05:01:49.353Z"
   }
  },
- "updatedAt": "2026-12-03T02:11:24.076Z",
- "cachedAt": "2026-12-03T02:10:03.152Z"
+ "updatedAt": "2026-12-03T05:01:49.353Z",
+ "cachedAt": "2026-12-03T05:01:45.267Z"
 }
