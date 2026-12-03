@@ -14,7 +14,7 @@
    "savedAt": "2026-12-03T02:11:24.076Z"
   },
   "test-T01": {
-   "mode": "standard",
+   "mode": "total",
    "total": 74,
    "tiers": {},
    "adjust": {},
@@ -23,7 +23,7 @@
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-03T15:51:52.762Z",
+   "savedAt": "2026-12-03T15:52:03.722Z",
    "qualityAdopt": true,
    "qualityTier": "C",
    "qualityRange": [
@@ -32,6 +32,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-03T15:51:52.762Z",
- "cachedAt": "2026-12-03T15:50:07.834Z"
+ "updatedAt": "2026-12-03T15:52:03.722Z",
+ "cachedAt": "2026-12-03T15:51:52.762Z"
 }
