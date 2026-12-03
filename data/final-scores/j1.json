@@ -1,0 +1,19 @@
+{
+ "judgeId": "j1",
+ "items": {
+  "F20": {
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "freeMode": true,
+   "free": {},
+   "savedAt": "2026-12-03T02:11:24.076Z"
+  }
+ },
+ "updatedAt": "2026-12-03T02:11:24.076Z",
+ "cachedAt": "2026-12-03T02:10:03.152Z"
+}
