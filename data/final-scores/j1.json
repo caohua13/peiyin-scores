@@ -15,7 +15,7 @@
   },
   "test-T01": {
    "mode": "total",
-   "total": null,
+   "total": 74,
    "tiers": {},
    "adjust": {},
    "extraDeduct": 0,
@@ -23,7 +23,13 @@
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-03T05:07:36.328Z"
+   "savedAt": "2026-12-03T05:07:36.328Z",
+   "qualityAdopt": true,
+   "qualityTier": "C",
+   "qualityRange": [
+    72,
+    76
+   ]
   }
  },
  "updatedAt": "2026-12-03T05:07:36.328Z",
