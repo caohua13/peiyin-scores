@@ -32,7 +32,7 @@
    ]
   },
   "F07": {
-   "mode": "standard",
+   "mode": "total",
    "total": null,
    "tiers": {},
    "adjust": {},
@@ -41,9 +41,9 @@
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-04T15:50:04.658Z"
+   "savedAt": "2026-12-04T15:53:37.086Z"
   }
  },
- "updatedAt": "2026-12-04T15:50:04.658Z",
- "cachedAt": "2026-12-04T15:40:38.183Z"
+ "updatedAt": "2026-12-04T15:53:37.086Z",
+ "cachedAt": "2026-12-04T15:50:04.658Z"
 }
