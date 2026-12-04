@@ -30,8 +30,20 @@
     72,
     76
    ]
+  },
+  "F07": {
+   "mode": "standard",
+   "total": null,
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-04T15:50:04.658Z"
   }
  },
- "updatedAt": "2026-12-03T15:52:03.722Z",
- "cachedAt": "2026-12-03T15:51:52.762Z"
+ "updatedAt": "2026-12-04T15:50:04.658Z",
+ "cachedAt": "2026-12-04T15:40:38.183Z"
 }
