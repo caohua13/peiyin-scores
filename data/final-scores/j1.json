@@ -90,8 +90,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-08T14:04:15.824Z"
+  },
+  "F10": {
+   "mode": "total",
+   "total": 88,
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-08T14:08:06.697Z"
   }
  },
- "updatedAt": "2026-12-08T14:04:15.824Z",
- "cachedAt": "2026-12-08T14:04:13.521Z"
+ "updatedAt": "2026-12-08T14:08:06.697Z",
+ "cachedAt": "2026-12-08T14:04:15.824Z"
 }
