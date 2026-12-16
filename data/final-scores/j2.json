@@ -132,8 +132,20 @@
    "note": "",
    "abstain": false,
    "savedAt": "2026-12-16T11:00:54.357Z"
+  },
+  "F17": {
+   "mode": "total",
+   "total": 8,
+   "tiers": {},
+   "adjust": {},
+   "extraDeduct": 0,
+   "dq": false,
+   "review": 0,
+   "note": "",
+   "abstain": false,
+   "savedAt": "2026-12-16T11:01:33.169Z"
   }
  },
- "updatedAt": "2026-12-16T11:00:54.357Z",
- "cachedAt": "2026-12-16T11:00:53.530Z"
+ "updatedAt": "2026-12-16T11:01:33.169Z",
+ "cachedAt": "2026-12-16T11:00:54.357Z"
 }
