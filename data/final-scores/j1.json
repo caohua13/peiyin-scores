@@ -227,7 +227,7 @@
   },
   "F14": {
    "mode": "total",
-   "total": 8,
+   "total": 85,
    "tiers": {},
    "adjust": {},
    "extraDeduct": 0,
@@ -235,7 +235,7 @@
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-08T14:45:42.280Z"
+   "savedAt": "2026-12-17T00:36:42.678Z"
   },
   "F19": {
    "mode": "total",
@@ -250,6 +250,6 @@
    "savedAt": "2026-12-08T14:46:18.466Z"
   }
  },
- "updatedAt": "2026-12-17T00:36:26.654Z",
- "cachedAt": "2026-12-17T00:36:14.412Z"
+ "updatedAt": "2026-12-17T00:36:42.678Z",
+ "cachedAt": "2026-12-17T00:36:26.654Z"
 }
