@@ -3,7 +3,7 @@
  "items": {
   "F01": {
    "mode": "total",
-   "total": 9,
+   "total": 94,
    "tiers": {},
    "adjust": {},
    "extraDeduct": 0,
@@ -11,7 +11,7 @@
    "review": 0,
    "note": "",
    "abstain": false,
-   "savedAt": "2026-12-16T10:53:18.382Z"
+   "savedAt": "2026-12-17T00:38:34.840Z"
   },
   "test-T01": {
    "mode": "total",
@@ -254,6 +254,6 @@
    "savedAt": "2026-12-16T11:09:07.794Z"
   }
  },
- "updatedAt": "2026-12-17T00:38:25.135Z",
- "cachedAt": "2026-12-17T00:38:00.328Z"
+ "updatedAt": "2026-12-17T00:38:34.840Z",
+ "cachedAt": "2026-12-17T00:38:25.135Z"
 }
